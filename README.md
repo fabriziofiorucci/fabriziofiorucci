@@ -44,6 +44,7 @@ Contributions to the NGINX ecosystem — all available on [NGINX Demos](https://
 | Project | Description |
 |---------|-------------|
 | [**Tapeosaurus**](https://github.com/fabriziofiorucci/Tapeosaurus) | Wemos D1-based, cycle-accurate Datasette tape dumper for the Commodore 16, Plus/4, 64, 128, Spectrum and MSX |
+| [**Tapuino Enclosure**](https://github.com/sweetlilmre/tapuino/tree/master/CAD) | 3D-printable enclosure for the Tapuino project |
 
 ---
 
@@ -54,7 +55,6 @@ Contributions to the NGINX ecosystem — all available on [NGINX Demos](https://
 | [**PiNAS**](https://github.com/fabriziofiorucci/PiNAS) | A Raspberry Pi-powered network-attached storage system |
 | [**Full Weather Station**](https://github.com/fabriziofiorucci/Full-Weather-Station) | Feature-complete ESP8266-based weather station |
 | [**Streamdeck**](https://github.com/fabriziofiorucci/Streamdeck) | Arduino-based custom stream deck controller |
-| [**Tapuino Enclosure**](https://github.com/sweetlilmre/tapuino/tree/master/CAD) | 3D-printable enclosure for the Tapuino project |
 | [**RetroBench PSU**](https://github.com/fabriziofiorucci/RetroBench-PSU) | Versatile bench power supply for Commodore retrocomputers |
 | [**ILI9486 driver for Raspberry Pico**](https://github.com/fabriziofiorucci/Raspberry-Pico-ili9486-micropython) | Ultra-fast Micropython driver for the ILI9486 3.5″ TFT LCD, optimised for Raspberry Pi Pico |
 | [**pico-nrf24l01**](https://github.com/fabriziofiorucci/pico-nrf24l01) | A MicroPython driver for the NRF24L01 / NRF24L01+ 2.4GHz radio module, written for the Raspberry Pi Pico  |
