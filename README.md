@@ -65,7 +65,7 @@ Contributions to the NGINX ecosystem — all available on [NGINX Demos](https://
 
 <p align="center"> <img src="https://github-stats-extended.vercel.app/api?username=fabriziofiorucci&count_private=true&show_icons=true" /> </p>
 
-<p align="center"> <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=fabriziofiorucci&hide=javascript,html,css" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=fabriziofiorucci&theme=swift&hide_border=false" /></p>
+<p align="center"> <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=fabriziofiorucci&hide=javascript,html,css" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=fabriziofiorucci&hide_border=false" /></p>
 ---
 
 ## 🤝 Connect
