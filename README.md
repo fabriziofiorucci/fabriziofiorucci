@@ -22,6 +22,7 @@
 | [**F5 WAF Policy Manager**](https://github.com/f5devcentral/F5-WAF-Policy-Manager) | [F5 DevCentral](https://github.com/f5devcentral/) |
 | [**NGINX Ingress Controller Lab**](https://github.com/f5devcentral/NGINX-Ingress-Controller-Lab) | [F5 DevCentral](https://github.com/f5devcentral/) |
 | [**NGINX Gateway Fabric Lab**](https://github.com/f5devcentral/NGINX-Gateway-Fabric-Lab/) | [F5 DevCentral](https://github.com/f5devcentral/) |
+| [**NGINX Gateway Fabric For AI**](https://github.com/f5devcentral/NGINX-Gateway-Fabric-For-AI) | [F5 DevCentral](https://github.com/f5devcentral/) |
 
 ---
 
