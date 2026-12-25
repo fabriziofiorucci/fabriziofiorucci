@@ -46,6 +46,8 @@ Contributions to the NGINX ecosystem — all available on [NGINX Demos](https://
 |---------|-------------|
 | [**Tapeosaurus**](https://github.com/fabriziofiorucci/Tapeosaurus) | Wemos D1-based, cycle-accurate Datasette tape dumper for the Commodore 16, Plus/4, 64, 128, Spectrum and MSX |
 | [**Tapuino Enclosure**](https://github.com/sweetlilmre/tapuino/tree/master/CAD) | 3D-printable enclosure for the Tapuino project |
+| [**Marea**](https://github.com/fabriziofiorucci/marea) | A falling-cargo puzzle for the Commodore 16, written in 7501 assembly |
+| [**Tramontana**](https://github.com/fabriziofiorucci/tramontana) | A river run in five skies: a 3D shooter for the stock 16 KB Commodore 16 |
 
 ---
 
