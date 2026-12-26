@@ -53,6 +53,7 @@ Contributions to the NGINX ecosystem — all available on [NGINX Demos](https://
 | [**Marea**](https://github.com/fabriziofiorucci/marea) | A falling-cargo puzzle for the Commodore 16, written in 7501 assembly |
 | [**The Gilded Gloaming**](https://github.com/fabriziofiorucci/gilded-gloaming) | A platform game in six streets for the Commodore 16. Stock machine, 16 KB, no expansion, all 7501 |
 | [**Tramontana**](https://github.com/fabriziofiorucci/tramontana) | A river run in five skies: a 3D shooter for the stock 16 KB Commodore 16 |
+| [**First Rain**](https://github.com/fabriziofiorucci/first-rain) | A survival and terraforming game for a stock Commodore Amiga 500 |
 
 ---
 
